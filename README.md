@@ -1,3 +1,5 @@
+> **Archived on 2026-12-19.** This was Asgard OS's fork of zortos293/Lichii. Asgard OS moved off GitHub, and this copy no longer gets updates; the original is https://github.com/zortos293/Lichii.
+
 <!--
 # SPDX-FileCopyrightText: Copyright 2025 Eden Emulator Project
 # SPDX-License-Identifier: GPL-3.0-or-later
